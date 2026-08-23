@@ -9,6 +9,8 @@ from .providers import ModelClient, ProviderConfig
 from .retrieval import RETRIEVAL_MODES
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="context-compiler",
